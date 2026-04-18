@@ -1,0 +1,44 @@
+{
+  "source": "PubChem CID 16129778",
+  "formula": "C76H52O46",
+  "molecular_weight": 1701.2060000000001,
+  "n_rotatable_bonds": 46,
+  "n_conformers": 10,
+  "pdb_files": [
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf0.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf1.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf2.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf3.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf4.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf5.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf6.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf7.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf8.pdb",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf9.pdb"
+  ],
+  "pdbqt_files": [
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf0.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf1.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf2.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf3.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf4.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf5.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf6.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf7.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf8.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_conf9.pdbqt"
+  ],
+  "rigid_pdbqt_files": [
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf3.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf4.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf5.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf6.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf7.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf8.pdbqt",
+    "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf9.pdbqt"
+  ],
+  "sdf_file": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_all.sdf"
+}

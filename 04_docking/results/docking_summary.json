@@ -1,0 +1,82 @@
+[
+  {
+    "Protein": "3AUP (7S)",
+    "Condition": "Native",
+    "Best Energy (kcal/mol)": "-14.36",
+    "Mean Energy (kcal/mol)": "-14.36",
+    "Std": "N/A",
+    "N_poses": 1
+  },
+  {
+    "Protein": "3AUP (7S)",
+    "Condition": "80\u00b0C-4h",
+    "Best Energy (kcal/mol)": "-14.63",
+    "Mean Energy (kcal/mol)": "-14.49",
+    "Std": "0.18",
+    "N_poses": 3
+  },
+  {
+    "Protein": "3AUP (7S)",
+    "Condition": "80\u00b0C-8h",
+    "Best Energy (kcal/mol)": "-14.41",
+    "Mean Energy (kcal/mol)": "-14.00",
+    "Std": "0.37",
+    "N_poses": 3
+  },
+  {
+    "Protein": "3AUP (7S)",
+    "Condition": "95\u00b0C-4h",
+    "Best Energy (kcal/mol)": "-14.66",
+    "Mean Energy (kcal/mol)": "-14.47",
+    "Std": "0.21",
+    "N_poses": 3
+  },
+  {
+    "Protein": "3AUP (7S)",
+    "Condition": "95\u00b0C-8h",
+    "Best Energy (kcal/mol)": "-14.46",
+    "Mean Energy (kcal/mol)": "-13.94",
+    "Std": "0.38",
+    "N_poses": 3
+  },
+  {
+    "Protein": "1OD5 (11S)",
+    "Condition": "Native",
+    "Best Energy (kcal/mol)": "-15.41",
+    "Mean Energy (kcal/mol)": "-15.41",
+    "Std": "N/A",
+    "N_poses": 1
+  },
+  {
+    "Protein": "1OD5 (11S)",
+    "Condition": "80\u00b0C-4h",
+    "Best Energy (kcal/mol)": "-16.01",
+    "Mean Energy (kcal/mol)": "-15.62",
+    "Std": "0.28",
+    "N_poses": 3
+  },
+  {
+    "Protein": "1OD5 (11S)",
+    "Condition": "80\u00b0C-8h",
+    "Best Energy (kcal/mol)": "-15.94",
+    "Mean Energy (kcal/mol)": "-15.09",
+    "Std": "0.60",
+    "N_poses": 3
+  },
+  {
+    "Protein": "1OD5 (11S)",
+    "Condition": "95\u00b0C-4h",
+    "Best Energy (kcal/mol)": "-15.65",
+    "Mean Energy (kcal/mol)": "-15.54",
+    "Std": "0.12",
+    "N_poses": 3
+  },
+  {
+    "Protein": "1OD5 (11S)",
+    "Condition": "95\u00b0C-8h",
+    "Best Energy (kcal/mol)": "-14.81",
+    "Mean Energy (kcal/mol)": "-14.58",
+    "Std": "0.18",
+    "N_poses": 3
+  }
+]

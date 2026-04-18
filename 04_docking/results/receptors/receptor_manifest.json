@@ -1,0 +1,154 @@
+{
+  "3AUP_native": {
+    "pdb": "/home/siton02/md0/crf/khsw/01_structure_prep/structures_prep/3AUP_native.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_native.pdbqt"
+  },
+  "3AUP_80C_4h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_4h/3AUP_80C_4h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c0.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 0
+  },
+  "3AUP_80C_4h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_4h/3AUP_80C_4h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c1.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 1
+  },
+  "3AUP_80C_4h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_4h/3AUP_80C_4h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c2.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 2
+  },
+  "3AUP_80C_8h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c0.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 0
+  },
+  "3AUP_80C_8h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c1.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 1
+  },
+  "3AUP_80C_8h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c2.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 2
+  },
+  "3AUP_95C_4h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_4h/3AUP_95C_4h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c0.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 0
+  },
+  "3AUP_95C_4h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_4h/3AUP_95C_4h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c1.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 1
+  },
+  "3AUP_95C_4h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_4h/3AUP_95C_4h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c2.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 2
+  },
+  "3AUP_95C_8h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_8h/3AUP_95C_8h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c0.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 0
+  },
+  "3AUP_95C_8h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_8h/3AUP_95C_8h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c1.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 1
+  },
+  "3AUP_95C_8h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_95C_8h/3AUP_95C_8h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c2.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 2
+  },
+  "1OD5_native": {
+    "pdb": "/home/siton02/md0/crf/khsw/01_structure_prep/structures_prep/1OD5_native.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_native.pdbqt"
+  },
+  "1OD5_80C_4h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_4h/1OD5_80C_4h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c0.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 0
+  },
+  "1OD5_80C_4h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_4h/1OD5_80C_4h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c1.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 1
+  },
+  "1OD5_80C_4h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_4h/1OD5_80C_4h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c2.pdbqt",
+    "condition": "80C_4h",
+    "cluster_id": 2
+  },
+  "1OD5_80C_8h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_8h/1OD5_80C_8h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c0.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 0
+  },
+  "1OD5_80C_8h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_8h/1OD5_80C_8h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c1.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 1
+  },
+  "1OD5_80C_8h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_80C_8h/1OD5_80C_8h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c2.pdbqt",
+    "condition": "80C_8h",
+    "cluster_id": 2
+  },
+  "1OD5_95C_4h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c0.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 0
+  },
+  "1OD5_95C_4h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c1.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 1
+  },
+  "1OD5_95C_4h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c2.pdbqt",
+    "condition": "95C_4h",
+    "cluster_id": 2
+  },
+  "1OD5_95C_8h_c0": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_8h/1OD5_95C_8h_conf0.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c0.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 0
+  },
+  "1OD5_95C_8h_c1": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_8h/1OD5_95C_8h_conf1.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c1.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 1
+  },
+  "1OD5_95C_8h_c2": {
+    "pdb": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_8h/1OD5_95C_8h_conf2.pdb",
+    "pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c2.pdbqt",
+    "condition": "95C_8h",
+    "cluster_id": 2
+  }
+}

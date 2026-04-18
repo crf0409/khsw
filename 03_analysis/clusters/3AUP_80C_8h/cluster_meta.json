@@ -1,0 +1,31 @@
+{
+  "protein": "3AUP",
+  "condition": "80C_8h",
+  "label": "80\u00b0C-8h",
+  "method": "ProDy_ANM",
+  "anm_params": {
+    "temp_K": 353,
+    "n_modes_sample": 15,
+    "amp_scale": 14.0
+  },
+  "centroids": [
+    {
+      "cluster_id": 0,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.15898072362436072,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf0.pdb"
+    },
+    {
+      "cluster_id": 1,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.20206653929325072,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf1.pdb"
+    },
+    {
+      "cluster_id": 2,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.22292182991043127,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/3AUP_80C_8h/3AUP_80C_8h_conf2.pdb"
+    }
+  ]
+}

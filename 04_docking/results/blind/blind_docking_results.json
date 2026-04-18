@@ -1,0 +1,1187 @@
+{
+  "1OD5_80C_4h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.75074958319446,
+      62.89742780926978,
+      -73.89477859286411
+    ],
+    "best_energy": -15.515,
+    "all_energies": [
+      [
+        -15.515,
+        -15.515,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.3,
+        -14.3,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.003,
+        -13.003,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.773,
+        -12.773,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.562,
+        -12.562,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_4h_c0_lig0_poses.pdbqt"
+  },
+  "1OD5_80C_4h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.75126075358456,
+      62.891167055685145,
+      -73.9104664888296
+    ],
+    "best_energy": -15.342,
+    "all_energies": [
+      [
+        -15.342,
+        -15.342,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.419,
+        -14.419,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.15,
+        -13.15,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.765,
+        -12.765,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.728,
+        -12.728,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_4h_c1_lig0_poses.pdbqt"
+  },
+  "1OD5_80C_4h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_4h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.746680226742217,
+      62.89292397465814,
+      -73.90071357119038
+    ],
+    "best_energy": -16.014,
+    "all_energies": [
+      [
+        -16.014,
+        -16.014,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_4h_c2_lig0_poses.pdbqt"
+  },
+  "1OD5_80C_8h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "center": [
+      21.766671223741167,
+      62.914007335778585,
+      -73.91899966655555
+    ],
+    "best_energy": -14.723,
+    "all_energies": [
+      [
+        -14.723,
+        -14.723,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.967,
+        -13.967,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.082,
+        -13.082,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.839,
+        -12.839,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.642,
+        -12.642,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_8h_c0_lig1_poses.pdbqt"
+  },
+  "1OD5_80C_8h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.74710970323443,
+      62.883660553517934,
+      -73.90951050350125
+    ],
+    "best_energy": -15.937,
+    "all_energies": [
+      [
+        -15.937,
+        -15.937,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.304,
+        -13.304,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_8h_c1_lig0_poses.pdbqt"
+  },
+  "1OD5_80C_8h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_80C_8h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "center": [
+      21.71828809603202,
+      62.88796798932973,
+      -73.89782827609221
+    ],
+    "best_energy": -14.61,
+    "all_energies": [
+      [
+        -14.61,
+        -14.61,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.585,
+        -13.585,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.35,
+        -13.35,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.21,
+        -13.21,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.158,
+        -13.158,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_80C_8h_c2_lig1_poses.pdbqt"
+  },
+  "1OD5_95C_4h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.749775925308487,
+      62.89788262754258,
+      -73.89288029343112
+    ],
+    "best_energy": -15.65,
+    "all_energies": [
+      [
+        -15.65,
+        -15.65,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.014,
+        -14.014,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.894,
+        -12.894,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.681,
+        -12.681,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.677,
+        -12.677,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_4h_c0_lig0_poses.pdbqt"
+  },
+  "1OD5_95C_4h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.75042614204732,
+      62.889914304768226,
+      -73.91290430143378
+    ],
+    "best_energy": -15.369,
+    "all_energies": [
+      [
+        -15.369,
+        -15.369,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.843,
+        -13.843,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.103,
+        -13.103,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.74,
+        -12.74,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.616,
+        -12.616,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_4h_c1_lig0_poses.pdbqt"
+  },
+  "1OD5_95C_4h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_4h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.74457352450815,
+      62.892117372457335,
+      -73.90044214738263
+    ],
+    "best_energy": -15.598,
+    "all_energies": [
+      [
+        -15.598,
+        -15.598,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.632,
+        -13.632,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.801,
+        -12.801,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_4h_c2_lig0_poses.pdbqt"
+  },
+  "1OD5_95C_8h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      21.770542514171446,
+      62.91970556852284,
+      -73.92440046682219
+    ],
+    "best_energy": -14.814,
+    "all_energies": [
+      [
+        -14.814,
+        -14.814,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.74,
+        -14.74,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.518,
+        -14.518,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.052,
+        -14.052,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.612,
+        -13.612,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_8h_c0_lig2_poses.pdbqt"
+  },
+  "1OD5_95C_8h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.744812270756896,
+      62.87984861620548,
+      -73.91198166055347
+    ],
+    "best_energy": -14.551,
+    "all_energies": [
+      [
+        -14.551,
+        -14.551,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.268,
+        -12.268,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.184,
+        -12.184,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.004,
+        -12.004,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -11.74,
+        -11.74,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_8h_c1_lig0_poses.pdbqt"
+  },
+  "1OD5_95C_8h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_95C_8h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "center": [
+      21.706958319439792,
+      62.88555218406129,
+      -73.89661787262422
+    ],
+    "best_energy": -14.373,
+    "all_energies": [
+      [
+        -14.373,
+        -14.373,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.825,
+        -13.825,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.642,
+        -13.642,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.445,
+        -13.445,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.301,
+        -13.301,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_95C_8h_c2_lig1_poses.pdbqt"
+  },
+  "1OD5_native": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/1OD5_native.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      21.754387795931954,
+      62.895797932644186,
+      -73.90161787262441
+    ],
+    "best_energy": -15.411,
+    "all_energies": [
+      [
+        -15.411,
+        -15.411,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.859,
+        -14.859,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.364,
+        -13.364,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.832,
+        -12.832,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.709,
+        -12.709,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/1OD5_native_lig0_poses.pdbqt"
+  },
+  "3AUP_80C_4h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      -18.984794230100796,
+      -47.24772992700724,
+      2.5933614876607622
+    ],
+    "best_energy": -14.588,
+    "all_energies": [
+      [
+        -14.588,
+        -14.588,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.881,
+        -13.881,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.159,
+        -13.159,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.804,
+        -12.804,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.79,
+        -12.79,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_4h_c0_lig0_poses.pdbqt"
+  },
+  "3AUP_80C_4h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.983900938477575,
+      -47.24949774070211,
+      2.5884960027806763
+    ],
+    "best_energy": -14.633,
+    "all_energies": [
+      [
+        -14.633,
+        -14.633,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.712,
+        -13.712,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.079,
+        -13.079,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.773,
+        -12.773,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.571,
+        -12.571,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_4h_c1_lig2_poses.pdbqt"
+  },
+  "3AUP_80C_4h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_4h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.984271810914148,
+      -47.25168161279109,
+      2.5986346889120613
+    ],
+    "best_energy": -14.24,
+    "all_energies": [
+      [
+        -14.24,
+        -14.24,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.056,
+        -14.056,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.527,
+        -13.527,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.308,
+        -13.308,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.227,
+        -13.227,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_4h_c2_lig2_poses.pdbqt"
+  },
+  "3AUP_80C_8h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "center": [
+      -18.97331421619743,
+      -47.252687521723985,
+      2.571540493569693
+    ],
+    "best_energy": -14.076,
+    "all_energies": [
+      [
+        -14.076,
+        -14.076,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.168,
+        -13.168,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.861,
+        -12.861,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.385,
+        -12.385,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.373,
+        -12.373,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_8h_c0_lig1_poses.pdbqt"
+  },
+  "3AUP_80C_8h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.977319429961785,
+      -47.24956204379565,
+      2.6108564476885605
+    ],
+    "best_energy": -14.412,
+    "all_energies": [
+      [
+        -14.412,
+        -14.412,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.104,
+        -14.104,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.935,
+        -13.935,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.595,
+        -13.595,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.525,
+        -13.525,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_8h_c1_lig2_poses.pdbqt"
+  },
+  "3AUP_80C_8h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_80C_8h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      -19.00322558220363,
+      -47.23582168925974,
+      2.6143326381647545
+    ],
+    "best_energy": -13.506,
+    "all_energies": [
+      [
+        -13.506,
+        -13.506,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.685,
+        -12.685,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.445,
+        -12.445,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.426,
+        -12.426,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.397,
+        -12.397,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_80C_8h_c2_lig0_poses.pdbqt"
+  },
+  "3AUP_95C_4h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.98574417796315,
+      -47.24909454292666,
+      2.5940935001737864
+    ],
+    "best_energy": -14.578,
+    "all_energies": [
+      [
+        -14.578,
+        -14.578,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.426,
+        -13.426,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.318,
+        -13.318,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.245,
+        -13.245,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.516,
+        -12.516,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_4h_c0_lig2_poses.pdbqt"
+  },
+  "3AUP_95C_4h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      -18.9846367744178,
+      -47.251402850191226,
+      2.5878887730274625
+    ],
+    "best_energy": -14.656,
+    "all_energies": [
+      [
+        -14.656,
+        -14.656,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.68,
+        -13.68,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.981,
+        -12.981,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.944,
+        -12.944,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.853,
+        -12.853,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_4h_c1_lig0_poses.pdbqt"
+  },
+  "3AUP_95C_4h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_4h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf1.pdbqt",
+    "center": [
+      -18.98506082725061,
+      -47.25420716023641,
+      2.6008286409454278
+    ],
+    "best_energy": -14.173,
+    "all_energies": [
+      [
+        -14.173,
+        -14.173,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.914,
+        -13.914,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.582,
+        -13.582,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.304,
+        -13.304,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.263,
+        -13.263,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_4h_c2_lig1_poses.pdbqt"
+  },
+  "3AUP_95C_8h_c0": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c0.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.97082273201252,
+      -47.255797010775126,
+      2.565505735140772
+    ],
+    "best_energy": -13.779,
+    "all_energies": [
+      [
+        -13.779,
+        -13.779,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.589,
+        -13.589,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.424,
+        -13.424,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.101,
+        -13.101,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.847,
+        -12.847,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_8h_c0_lig2_poses.pdbqt"
+  },
+  "3AUP_95C_8h_c1": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c1.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.976137990962787,
+      -47.25171915189427,
+      2.61716614529024
+    ],
+    "best_energy": -14.464,
+    "all_energies": [
+      [
+        -14.464,
+        -14.464,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -14.118,
+        -14.118,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.16,
+        -13.16,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.056,
+        -13.056,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.908,
+        -12.908,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_8h_c1_lig2_poses.pdbqt"
+  },
+  "3AUP_95C_8h_c2": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_95C_8h_c2.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf0.pdbqt",
+    "center": [
+      -19.01012756343413,
+      -47.233671880431075,
+      2.621739659367393
+    ],
+    "best_energy": -13.584,
+    "all_energies": [
+      [
+        -13.584,
+        -13.584,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.214,
+        -13.214,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.886,
+        -12.886,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.814,
+        -12.814,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.575,
+        -12.575,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_95C_8h_c2_lig0_poses.pdbqt"
+  },
+  "3AUP_native": {
+    "receptor": "/home/siton02/md0/crf/khsw/04_docking/results/receptors/3AUP_native.pdbqt",
+    "ligand": "/home/siton02/md0/crf/khsw/01_structure_prep/ligand/tannic_acid_rigid_conf2.pdbqt",
+    "center": [
+      -18.981290232881502,
+      -47.24265693430655,
+      2.5907473062217554
+    ],
+    "best_energy": -14.357,
+    "all_energies": [
+      [
+        -14.357,
+        -14.357,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.873,
+        -13.873,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.75,
+        -13.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -13.347,
+        -13.347,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -12.953,
+        -12.953,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "output_pdbqt": "/home/siton02/md0/crf/khsw/04_docking/results/blind/3AUP_native_lig2_poses.pdbqt"
+  }
+}

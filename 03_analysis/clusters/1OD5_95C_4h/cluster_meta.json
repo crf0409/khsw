@@ -1,0 +1,31 @@
+{
+  "protein": "1OD5",
+  "condition": "95C_4h",
+  "label": "95\u00b0C-4h",
+  "method": "ProDy_ANM",
+  "anm_params": {
+    "temp_K": 368,
+    "n_modes_sample": 8,
+    "amp_scale": 10.0
+  },
+  "centroids": [
+    {
+      "cluster_id": 0,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.192608162395337,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf0.pdb"
+    },
+    {
+      "cluster_id": 1,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.25447193337825474,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf1.pdb"
+    },
+    {
+      "cluster_id": 2,
+      "cluster_size": 1,
+      "mean_intra_rmsd_nm": 0.27325567620918045,
+      "pdb_file": "/home/siton02/md0/crf/khsw/03_analysis/clusters/1OD5_95C_4h/1OD5_95C_4h_conf2.pdb"
+    }
+  ]
+}
